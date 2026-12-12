@@ -1,7 +1,0 @@
-".\build\STARTUP.obj",
-".\build\main.obj",
-".\build\wiring.obj",
-".\build\wiring_digital.obj",
-".\build\pins_arduino.obj" 
-TO ".\build\My51Duino" 
-PRINT(".\My51Duino.m51") RAMSIZE(256) 
